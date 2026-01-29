@@ -1,0 +1,1083 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandra Prakash - SEO Specialist | Rank #1 on Google</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-blue': '#0B1426',
+                        'neon-green': '#00FF88',
+                        'light-blue': '#1E3A8A'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #0B1426 0%, #1E3A8A 100%);
+        }
+        .gradient-btn {
+            background: linear-gradient(135deg, #1E3A8A 0%, #00FF88 100%);
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .counter {
+            font-weight: 800;
+            font-size: 3rem;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .accordion-content.active {
+            max-height: 200px;
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Google Ranking Animation Styles */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes float-delayed {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        
+        @keyframes bounce-slow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        @keyframes slideInFromBottom {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes rankingClimb {
+            0% { width: 0%; }
+            25% { width: 25%; }
+            50% { width: 50%; }
+            75% { width: 75%; }
+            100% { width: 100%; }
+        }
+        
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .animate-float-delayed {
+            animation: float-delayed 3s ease-in-out infinite 1s;
+        }
+        
+        .animate-bounce-slow {
+            animation: bounce-slow 2s ease-in-out infinite;
+        }
+        
+        .animate-slide-in {
+            animation: slideInFromBottom 0.6s ease-out forwards;
+        }
+        
+        .animate-ranking-climb {
+            animation: rankingClimb 4s ease-in-out forwards;
+        }
+        
+        .search-result {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .search-result.visible {
+            animation: slideInFromBottom 0.5s ease-out forwards;
+        }
+        
+        .ranking-highlight {
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 136, 0.3), transparent);
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -200px 0; }
+            100% { background-position: 200px 0; }
+        }
+    </style>
+</head>
+<body class="bg-white font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-deep-blue">
+                    Chandra<span class="text-neon-green">.</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-neon-green transition-colors">About</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-neon-green transition-colors">Portfolio</a>
+                    <a href="#services" class="text-gray-700 hover:text-neon-green transition-colors">Services</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-neon-green transition-colors">Testimonials</a>
+                    <a href="#contact" class="text-gray-700 hover:text-neon-green transition-colors">Contact</a>
+                </div>
+                <button class="gradient-btn text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                    Hire Me
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left fade-in">
+                    <h1 class="text-5xl md:text-7xl font-black text-white mb-6 leading-tight">
+                        I Help Businesses<br>
+                        Rank <span class="text-neon-green">#1</span> on Google
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-300 mb-4 font-medium">
+                        Chandra Prakash – SEO Specialist
+                    </p>
+                    <p class="text-lg text-gray-400 mb-12 max-w-2xl">
+                        Driving organic growth through data-driven SEO strategies that deliver measurable results
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <button class="gradient-btn text-white px-8 py-4 rounded-full font-bold text-lg hover:shadow-xl transition-all hover-scale">
+                            View Portfolio
+                        </button>
+                        <button class="border-2 border-neon-green text-neon-green px-8 py-4 rounded-full font-bold text-lg hover:bg-neon-green hover:text-deep-blue transition-all">
+                            Hire Me Now
+                        </button>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <!-- Google Search Results Animation -->
+                    <div class="bg-white rounded-3xl p-6 shadow-2xl">
+                        <div class="flex items-center mb-4 pb-4 border-b border-gray-200">
+                            <div class="flex items-center space-x-2">
+                                <div class="w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center">
+                                    <span class="text-white text-xs font-bold">G</span>
+                                </div>
+                                <span class="text-gray-600 text-sm">Google Search</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <div class="bg-gray-100 rounded-full p-3 flex items-center">
+                                <svg class="w-4 h-4 text-gray-400 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z"/>
+                                </svg>
+                                <span class="text-gray-600 text-sm">best SEO services</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Animated Search Results -->
+                        <div class="space-y-3" id="searchResults">
+                            <!-- Results will be populated by JavaScript -->
+                        </div>
+                        
+                        <!-- Ranking Progress Bar -->
+                        <div class="mt-6 pt-4 border-t border-gray-200">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-sm text-gray-600">Your Website Ranking</span>
+                                <span class="text-sm font-bold text-neon-green" id="rankingText">Not Found</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-red-500 via-yellow-500 to-neon-green h-3 rounded-full transition-all duration-3000" id="rankingBar" style="width: 0%"></div>
+                            </div>
+                            <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                <span>Page 10+</span>
+                                <span>Page 5</span>
+                                <span>Page 2</span>
+                                <span class="text-neon-green font-bold">#1</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Google Visibility Elements -->
+        <div class="absolute top-20 right-10 w-20 h-20 bg-white/10 backdrop-blur-sm rounded-2xl flex flex-col items-center justify-center animate-float border border-white/20">
+            <div class="text-neon-green text-xs font-bold mb-1">VISIBLE</div>
+            <div class="w-3 h-3 bg-neon-green rounded-full animate-pulse"></div>
+        </div>
+        
+        <div class="absolute bottom-20 left-10 w-24 h-16 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center animate-float-delayed border border-white/20">
+            <div class="text-center">
+                <div class="text-neon-green text-lg font-bold">#1</div>
+                <div class="text-white text-xs">Google</div>
+            </div>
+        </div>
+        
+        <div class="absolute top-1/3 left-1/4 w-16 h-16 bg-white/5 backdrop-blur-sm rounded-full flex items-center justify-center animate-bounce-slow border border-white/10">
+            <svg class="w-8 h-8 text-neon-green" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.097.118.112.221.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.748-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+            </svg>
+        </div>
+        
+        <div class="absolute top-2/3 right-1/3 w-18 h-12 bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center animate-pulse border border-white/20">
+            <div class="text-center">
+                <div class="text-neon-green text-xs font-bold">INDEXED</div>
+                <div class="flex space-x-1 mt-1">
+                    <div class="w-1 h-1 bg-neon-green rounded-full"></div>
+                    <div class="w-1 h-1 bg-neon-green rounded-full"></div>
+                    <div class="w-1 h-1 bg-neon-green rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h2 class="text-4xl md:text-5xl font-black text-deep-blue mb-6">
+                        About <span class="text-neon-green">Me</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        I'm Chandra Prakash, an SEO specialist with over 5 years of experience helping businesses dominate search results. My data-driven approach has helped 200+ clients achieve first-page rankings and drive sustainable organic growth.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        I specialize in technical SEO, content optimization, and link building strategies that deliver long-term results. Every campaign is backed by thorough research and continuous optimization.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-neon-green/10 text-neon-green px-4 py-2 rounded-full font-semibold">Technical SEO</span>
+                        <span class="bg-neon-green/10 text-neon-green px-4 py-2 rounded-full font-semibold">Content Strategy</span>
+                        <span class="bg-neon-green/10 text-neon-green px-4 py-2 rounded-full font-semibold">Link Building</span>
+                        <span class="bg-neon-green/10 text-neon-green px-4 py-2 rounded-full font-semibold">Local SEO</span>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <div class="bg-gradient-to-br from-deep-blue to-light-blue p-8 rounded-3xl text-white relative overflow-hidden">
+                        <h3 class="text-2xl font-bold mb-6">Why Choose Me?</h3>
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-neon-green rounded-full mr-4"></div>
+                                <span>Proven track record of 200+ successful projects</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-neon-green rounded-full mr-4"></div>
+                                <span>Average 300% increase in organic traffic</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-neon-green rounded-full mr-4"></div>
+                                <span>White-hat SEO techniques only</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-3 h-3 bg-neon-green rounded-full mr-4"></div>
+                                <span>Transparent reporting and communication</span>
+                            </div>
+                        </div>
+                        
+                        <!-- SEO Tools Used -->
+                        <div class="border-t border-white/20 pt-6">
+                            <h4 class="text-lg font-semibold mb-4 text-neon-green">Tools I Master</h4>
+                            <div class="grid grid-cols-3 gap-4">
+                                <div class="bg-white/10 rounded-lg p-3 text-center">
+                                    <div class="text-2xl mb-1">📊</div>
+                                    <div class="text-xs">Analytics</div>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-3 text-center">
+                                    <div class="text-2xl mb-1">🔍</div>
+                                    <div class="text-xs">SEMrush</div>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-3 text-center">
+                                    <div class="text-2xl mb-1">📈</div>
+                                    <div class="text-xs">Ahrefs</div>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-3 text-center">
+                                    <div class="text-2xl mb-1">🎯</div>
+                                    <div class="text-xs">GSC</div>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-3 text-center">
+                                    <div class="text-2xl mb-1">⚡</div>
+                                    <div class="text-xs">PageSpeed</div>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-3 text-center">
+                                    <div class="text-2xl mb-1">🔗</div>
+                                    <div class="text-xs">Screaming Frog</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating SEO Elements -->
+                        <div class="absolute -top-4 -right-4 w-16 h-16 bg-neon-green/20 rounded-full animate-pulse"></div>
+                        <div class="absolute -bottom-2 -left-2 w-12 h-12 bg-neon-green/10 rounded-full animate-pulse"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="fade-in">
+                    <div class="counter text-neon-green" data-target="5000">0</div>
+                    <p class="text-white font-semibold">Keywords Ranked</p>
+                </div>
+                <div class="fade-in">
+                    <div class="counter text-neon-green" data-target="200">0</div>
+                    <p class="text-white font-semibold">Websites Optimized</p>
+                </div>
+                <div class="fade-in">
+                    <div class="counter text-neon-green" data-target="2">0</div>
+                    <p class="text-white font-semibold">Million Monthly Visitors</p>
+                </div>
+                <div class="fade-in">
+                    <div class="counter text-neon-green" data-target="98">0</div>
+                    <p class="text-white font-semibold">% Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-black text-deep-blue mb-6">
+                    Success <span class="text-neon-green">Stories</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Real results from real clients. See how I've helped businesses achieve their SEO goals.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-scale fade-in relative overflow-hidden">
+                    <div class="text-3xl font-black text-neon-green mb-4">+450%</div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-3">E-commerce Growth</h3>
+                    <p class="text-gray-600 mb-4">Increased organic traffic by 450% for a fashion e-commerce store through strategic keyword targeting and technical optimization.</p>
+                    
+                    <!-- Keyword Rankings Visual -->
+                    <div class="mb-4">
+                        <div class="flex flex-wrap gap-2 mb-3">
+                            <span class="bg-neon-green/10 text-neon-green px-2 py-1 rounded text-xs font-semibold">#1 women shoes</span>
+                            <span class="bg-neon-green/10 text-neon-green px-2 py-1 rounded text-xs font-semibold">#2 fashion store</span>
+                            <span class="bg-neon-green/10 text-neon-green px-2 py-1 rounded text-xs font-semibold">#1 online boutique</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-gradient-to-r from-deep-blue to-neon-green h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-1">Keyword Performance: 85%</p>
+                    </div>
+                    
+                    <div class="flex justify-between text-sm text-gray-500">
+                        <span>Timeline: 6 months</span>
+                        <span>Industry: Fashion</span>
+                    </div>
+                    
+                    <!-- SEO Icon -->
+                    <div class="absolute top-4 right-4 w-8 h-8 bg-neon-green/10 rounded-full flex items-center justify-center">
+                        <svg class="w-4 h-4 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-scale fade-in relative overflow-hidden">
+                    <div class="text-3xl font-black text-neon-green mb-4">#1</div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-3">Local SEO Domination</h3>
+                    <p class="text-gray-600 mb-4">Achieved #1 rankings for 15+ local keywords for a dental practice, resulting in 200% more appointments.</p>
+                    
+                    <!-- Local SEO Map Visual -->
+                    <div class="mb-4 bg-gray-50 rounded-lg p-4">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-semibold text-gray-600">Local Rankings</span>
+                            <span class="text-xs text-neon-green font-bold">📍 NYC Area</span>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-600">dentist near me</span>
+                                <span class="bg-neon-green text-white px-2 py-1 rounded text-xs font-bold">#1</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-600">dental clinic NYC</span>
+                                <span class="bg-neon-green text-white px-2 py-1 rounded text-xs font-bold">#1</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-600">teeth cleaning</span>
+                                <span class="bg-neon-green text-white px-2 py-1 rounded text-xs font-bold">#2</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between text-sm text-gray-500">
+                        <span>Timeline: 4 months</span>
+                        <span>Industry: Healthcare</span>
+                    </div>
+                    
+                    <!-- Location Icon -->
+                    <div class="absolute top-4 right-4 w-8 h-8 bg-neon-green/10 rounded-full flex items-center justify-center">
+                        <svg class="w-4 h-4 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-scale fade-in relative overflow-hidden">
+                    <div class="text-3xl font-black text-neon-green mb-4">+300%</div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-3">SaaS Lead Generation</h3>
+                    <p class="text-gray-600 mb-4">Tripled organic leads for a B2B SaaS company through content optimization and strategic link building.</p>
+                    
+                    <!-- Lead Generation Funnel -->
+                    <div class="mb-4">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs text-gray-600">Organic Visitors</span>
+                                <span class="text-xs font-bold text-neon-green">15,000/mo</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-neon-green h-2 rounded-full" style="width: 100%"></div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between mt-3">
+                                <span class="text-xs text-gray-600">Qualified Leads</span>
+                                <span class="text-xs font-bold text-neon-green">1,200/mo</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-neon-green to-deep-blue h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between mt-3">
+                                <span class="text-xs text-gray-600">Conversions</span>
+                                <span class="text-xs font-bold text-neon-green">240/mo</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-deep-blue h-2 rounded-full" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between text-sm text-gray-500">
+                        <span>Timeline: 8 months</span>
+                        <span>Industry: Technology</span>
+                    </div>
+                    
+                    <!-- Analytics Icon -->
+                    <div class="absolute top-4 right-4 w-8 h-8 bg-neon-green/10 rounded-full flex items-center justify-center">
+                        <svg class="w-4 h-4 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-black text-deep-blue mb-6">
+                    My <span class="text-neon-green">Services</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive SEO solutions tailored to your business needs
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="p-8 border-2 border-gray-100 rounded-2xl hover:border-neon-green transition-all hover-scale fade-in">
+                    <div class="w-16 h-16 bg-neon-green/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-4">SEO Audit</h3>
+                    <p class="text-gray-600">Comprehensive analysis of your website's SEO performance with actionable recommendations.</p>
+                </div>
+                <div class="p-8 border-2 border-gray-100 rounded-2xl hover:border-neon-green transition-all hover-scale fade-in">
+                    <div class="w-16 h-16 bg-neon-green/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-4">On-Page SEO</h3>
+                    <p class="text-gray-600">Optimize your content, meta tags, and internal structure for maximum search visibility.</p>
+                </div>
+                <div class="p-8 border-2 border-gray-100 rounded-2xl hover:border-neon-green transition-all hover-scale fade-in">
+                    <div class="w-16 h-16 bg-neon-green/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-4">Off-Page SEO</h3>
+                    <p class="text-gray-600">Build high-quality backlinks and improve your domain authority through strategic outreach.</p>
+                </div>
+                <div class="p-8 border-2 border-gray-100 rounded-2xl hover:border-neon-green transition-all hover-scale fade-in">
+                    <div class="w-16 h-16 bg-neon-green/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.414 2.586a2 2 0 00-2.828 0L7 10.172V13h2.828l7.586-7.586a2 2 0 000-2.828z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-4">Local SEO</h3>
+                    <p class="text-gray-600">Dominate local search results and attract more customers in your area.</p>
+                </div>
+                <div class="p-8 border-2 border-gray-100 rounded-2xl hover:border-neon-green transition-all hover-scale fade-in">
+                    <div class="w-16 h-16 bg-neon-green/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-4">Technical SEO</h3>
+                    <p class="text-gray-600">Fix technical issues that prevent search engines from properly crawling and indexing your site.</p>
+                </div>
+                <div class="p-8 border-2 border-gray-100 rounded-2xl hover:border-neon-green transition-all hover-scale fade-in">
+                    <div class="w-16 h-16 bg-neon-green/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-neon-green" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
+                            <path fill-rule="evenodd" d="M4 5a2 2 0 012-2v1a1 1 0 102 0V3a2 2 0 012 2v6a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm2.5 7a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-4">Content Optimization</h3>
+                    <p class="text-gray-600">Create and optimize content that ranks well and converts visitors into customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-black text-white mb-6">
+                    Client <span class="text-neon-green">Testimonials</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                    Don't just take my word for it. Here's what my clients say about working with me.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-neon-green rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            S
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-deep-blue">Sarah Johnson</h4>
+                            <p class="text-gray-600 text-sm">CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Chandra transformed our online presence completely. Our organic traffic increased by 400% in just 6 months. His expertise in technical SEO is unmatched."</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-neon-green rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            M
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-deep-blue">Mike Chen</h4>
+                            <p class="text-gray-600 text-sm">Founder, LocalBiz</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Working with Chandra was a game-changer for our local business. We now rank #1 for all our target keywords and our phone hasn't stopped ringing!"</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-neon-green rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-deep-blue">Anna Rodriguez</h4>
+                            <p class="text-gray-600 text-sm">Marketing Director, GrowthCo</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Chandra's data-driven approach and transparent reporting made all the difference. Our ROI from SEO has exceeded all expectations."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-black text-deep-blue mb-6">
+                    Frequently Asked <span class="text-neon-green">Questions</span>
+                </h2>
+            </div>
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl shadow-sm fade-in">
+                    <button class="accordion-btn w-full text-left p-6 font-semibold text-deep-blue hover:text-neon-green transition-colors" onclick="toggleAccordion(this)">
+                        How long does it take to see SEO results?
+                        <span class="float-right text-2xl">+</span>
+                    </button>
+                    <div class="accordion-content px-6 pb-6">
+                        <p class="text-gray-600">SEO is a long-term strategy. You can typically expect to see initial improvements within 3-4 months, with significant results appearing after 6-12 months of consistent optimization.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm fade-in">
+                    <button class="accordion-btn w-full text-left p-6 font-semibold text-deep-blue hover:text-neon-green transition-colors" onclick="toggleAccordion(this)">
+                        Do you guarantee first page rankings?
+                        <span class="float-right text-2xl">+</span>
+                    </button>
+                    <div class="accordion-content px-6 pb-6">
+                        <p class="text-gray-600">While I can't guarantee specific rankings due to Google's algorithm changes, I focus on sustainable, white-hat strategies that consistently improve your search visibility and organic traffic.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm fade-in">
+                    <button class="accordion-btn w-full text-left p-6 font-semibold text-deep-blue hover:text-neon-green transition-colors" onclick="toggleAccordion(this)">
+                        What's included in your SEO audit?
+                        <span class="float-right text-2xl">+</span>
+                    </button>
+                    <div class="accordion-content px-6 pb-6">
+                        <p class="text-gray-600">My comprehensive SEO audit includes technical analysis, on-page optimization review, competitor analysis, keyword research, backlink profile assessment, and a detailed action plan.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm fade-in">
+                    <button class="accordion-btn w-full text-left p-6 font-semibold text-deep-blue hover:text-neon-green transition-colors" onclick="toggleAccordion(this)">
+                        How do you measure SEO success?
+                        <span class="float-right text-2xl">+</span>
+                    </button>
+                    <div class="accordion-content px-6 pb-6">
+                        <p class="text-gray-600">I track multiple KPIs including organic traffic growth, keyword rankings, conversion rates, and ROI. You'll receive detailed monthly reports showing progress and insights.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Process Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-black text-deep-blue mb-6">
+                    My SEO <span class="text-neon-green">Process</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    A proven methodology that consistently delivers results
+                </p>
+            </div>
+            
+            <!-- SERP Ranking Visualization -->
+            <div class="max-w-4xl mx-auto mb-16 fade-in">
+                <div class="bg-gray-50 rounded-3xl p-8">
+                    <h3 class="text-2xl font-bold text-deep-blue mb-6 text-center">Before vs After Rankings</h3>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Before -->
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-700 mb-4 text-center">Before SEO</h4>
+                            <div class="space-y-3">
+                                <div class="bg-white p-4 rounded-lg border-l-4 border-red-500">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-700">best accounting software</span>
+                                        <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-semibold">#47</span>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border-l-4 border-red-500">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-700">small business CRM</span>
+                                        <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-semibold">#23</span>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border-l-4 border-red-500">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-700">project management tool</span>
+                                        <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-semibold">#31</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- After -->
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-700 mb-4 text-center">After SEO</h4>
+                            <div class="space-y-3">
+                                <div class="bg-white p-4 rounded-lg border-l-4 border-neon-green">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-700">best accounting software</span>
+                                        <span class="bg-neon-green text-white px-3 py-1 rounded-full text-sm font-semibold">#1</span>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border-l-4 border-neon-green">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-700">small business CRM</span>
+                                        <span class="bg-neon-green text-white px-3 py-1 rounded-full text-sm font-semibold">#2</span>
+                                    </div>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border-l-4 border-neon-green">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-700">project management tool</span>
+                                        <span class="bg-neon-green text-white px-3 py-1 rounded-full text-sm font-semibold">#1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Arrow -->
+                    <div class="text-center my-8">
+                        <div class="inline-flex items-center justify-center w-16 h-16 bg-neon-green rounded-full">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Process Steps -->
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center fade-in">
+                    <div class="w-20 h-20 bg-neon-green/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl">🔍</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-3">1. Audit</h3>
+                    <p class="text-gray-600">Comprehensive analysis of your current SEO performance and opportunities</p>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="w-20 h-20 bg-neon-green/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl">🎯</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-3">2. Strategy</h3>
+                    <p class="text-gray-600">Custom SEO strategy tailored to your business goals and target audience</p>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="w-20 h-20 bg-neon-green/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl">⚡</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-3">3. Execute</h3>
+                    <p class="text-gray-600">Implementation of on-page, technical, and off-page SEO optimizations</p>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="w-20 h-20 bg-neon-green/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-3xl">📈</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-deep-blue mb-3">4. Monitor</h3>
+                    <p class="text-gray-600">Continuous monitoring and optimization for sustained growth</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-black text-white mb-6">
+                    Let's <span class="text-neon-green">Work Together</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                    Ready to dominate search results? Get in touch and let's discuss your SEO goals.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <form class="space-y-6" onsubmit="handleSubmit(event)">
+                        <div>
+                            <input type="text" placeholder="Your Name" class="w-full p-4 rounded-xl border-0 focus:ring-2 focus:ring-neon-green outline-none" required>
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Your Email" class="w-full p-4 rounded-xl border-0 focus:ring-2 focus:ring-neon-green outline-none" required>
+                        </div>
+                        <div>
+                            <input type="text" placeholder="Website URL" class="w-full p-4 rounded-xl border-0 focus:ring-2 focus:ring-neon-green outline-none">
+                        </div>
+                        <div>
+                            <textarea placeholder="Tell me about your SEO goals..." rows="5" class="w-full p-4 rounded-xl border-0 focus:ring-2 focus:ring-neon-green outline-none resize-none" required></textarea>
+                        </div>
+                        <button type="submit" class="gradient-btn text-white px-8 py-4 rounded-xl font-bold text-lg hover:shadow-xl transition-all w-full">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                <div class="fade-in">
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-6">Get In Touch</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-center text-gray-300">
+                                    <svg class="w-6 h-6 text-neon-green mr-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                    </svg>
+                                    chandra@seoexpert.com
+                                </div>
+                                <div class="flex items-center text-gray-300">
+                                    <svg class="w-6 h-6 text-neon-green mr-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                    </svg>
+                                    +1 (555) 123-4567
+                                </div>
+                                <div class="flex items-center text-gray-300">
+                                    <svg class="w-6 h-6 text-neon-green mr-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"/>
+                                    </svg>
+                                    New York, NY
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-white mb-4">Follow Me</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-12 h-12 bg-neon-green/20 rounded-full flex items-center justify-center text-neon-green hover:bg-neon-green hover:text-deep-blue transition-all">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="w-12 h-12 bg-neon-green/20 rounded-full flex items-center justify-center text-neon-green hover:bg-neon-green hover:text-deep-blue transition-all">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="w-12 h-12 bg-neon-green/20 rounded-full flex items-center justify-center text-neon-green hover:bg-neon-green hover:text-deep-blue transition-all">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.097.118.112.221.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.748-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-deep-blue py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-2xl font-bold text-white mb-4 md:mb-0">
+                    Chandra<span class="text-neon-green">.</span>
+                </div>
+                <div class="flex space-x-8 mb-4 md:mb-0">
+                    <a href="#about" class="text-gray-400 hover:text-neon-green transition-colors">About</a>
+                    <a href="#services" class="text-gray-400 hover:text-neon-green transition-colors">Services</a>
+                    <a href="#portfolio" class="text-gray-400 hover:text-neon-green transition-colors">Portfolio</a>
+                    <a href="#contact" class="text-gray-400 hover:text-neon-green transition-colors">Contact</a>
+                </div>
+                <p class="text-gray-400 text-sm">
+                    © 2024 Chandra Prakash. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Counter animation
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-target'));
+            const increment = target / 100;
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + (element.textContent.includes('Million') ? 'M+' : '+');
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current) + (element.textContent.includes('Million') ? 'M+' : '+');
+                }
+            }, 20);
+        }
+
+        // Start counters when they come into view
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        document.querySelectorAll('.counter').forEach(counter => {
+            counterObserver.observe(counter);
+        });
+
+        // Accordion functionality
+        function toggleAccordion(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('span');
+            
+            content.classList.toggle('active');
+            icon.textContent = content.classList.contains('active') ? '−' : '+';
+        }
+
+        // Form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for your message! I\'ll get back to you within 24 hours.');
+            event.target.reset();
+        }
+
+        // Google Search Results Animation
+        function animateGoogleRanking() {
+            const searchResults = document.getElementById('searchResults');
+            const rankingBar = document.getElementById('rankingBar');
+            const rankingText = document.getElementById('rankingText');
+            
+            // Initial search results (competitors)
+            const initialResults = [
+                { title: 'Top SEO Agency - Digital Marketing Solutions', url: 'topagency.com', rank: 1 },
+                { title: 'Professional SEO Services | Boost Your Rankings', url: 'proseo.com', rank: 2 },
+                { title: 'SEO Experts - Guaranteed Results in 90 Days', url: 'seoexperts.com', rank: 3 },
+                { title: 'Best SEO Company - Affordable Packages', url: 'bestseo.com', rank: 4 },
+                { title: 'Local SEO Services - Dominate Your Market', url: 'localseo.com', rank: 5 }
+            ];
+            
+            // Final results (after SEO work)
+            const finalResults = [
+                { title: 'Chandra Prakash - SEO Specialist | Rank #1 on Google', url: 'chandraprakash.com', rank: 1, highlight: true },
+                { title: 'Top SEO Agency - Digital Marketing Solutions', url: 'topagency.com', rank: 2 },
+                { title: 'Professional SEO Services | Boost Your Rankings', url: 'proseo.com', rank: 3 },
+                { title: 'SEO Experts - Guaranteed Results in 90 Days', url: 'seoexperts.com', rank: 4 },
+                { title: 'Best SEO Company - Affordable Packages', url: 'bestseo.com', rank: 5 }
+            ];
+            
+            function createSearchResult(result, index) {
+                return `
+                    <div class="search-result ${result.highlight ? 'ranking-highlight' : ''}" style="animation-delay: ${index * 0.2}s">
+                        <div class="flex items-start space-x-3 p-3 rounded-lg ${result.highlight ? 'bg-neon-green/10 border border-neon-green/30' : 'hover:bg-gray-50'}">
+                            <div class="flex-shrink-0 w-8 h-8 ${result.highlight ? 'bg-neon-green' : 'bg-gray-300'} rounded-full flex items-center justify-center">
+                                <span class="text-xs font-bold ${result.highlight ? 'text-white' : 'text-gray-600'}">${result.rank}</span>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-sm font-medium ${result.highlight ? 'text-neon-green' : 'text-blue-600'} truncate">${result.title}</h3>
+                                <p class="text-xs text-gray-500 mt-1">${result.url}</p>
+                                ${result.highlight ? '<div class="text-xs text-neon-green font-semibold mt-1">✓ Your Website - Now Ranking #1!</div>' : ''}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            
+            // Phase 1: Show initial results (website not visible)
+            setTimeout(() => {
+                searchResults.innerHTML = initialResults.map((result, index) => createSearchResult(result, index)).join('');
+                
+                // Animate results appearing
+                setTimeout(() => {
+                    document.querySelectorAll('.search-result').forEach((el, index) => {
+                        setTimeout(() => {
+                            el.classList.add('visible');
+                        }, index * 200);
+                    });
+                }, 100);
+                
+                // Update ranking status
+                rankingText.textContent = 'Page 10+';
+                rankingText.className = 'text-sm font-bold text-red-500';
+            }, 1000);
+            
+            // Phase 2: Start ranking progress
+            setTimeout(() => {
+                rankingBar.style.width = '25%';
+                rankingText.textContent = 'Page 5';
+                rankingText.className = 'text-sm font-bold text-yellow-500';
+            }, 3000);
+            
+            setTimeout(() => {
+                rankingBar.style.width = '50%';
+                rankingText.textContent = 'Page 3';
+                rankingText.className = 'text-sm font-bold text-yellow-600';
+            }, 4000);
+            
+            setTimeout(() => {
+                rankingBar.style.width = '75%';
+                rankingText.textContent = 'Page 2';
+                rankingText.className = 'text-sm font-bold text-orange-500';
+            }, 5000);
+            
+            // Phase 3: Reach #1 and update results
+            setTimeout(() => {
+                rankingBar.style.width = '100%';
+                rankingText.textContent = '#1 Position!';
+                rankingText.className = 'text-sm font-bold text-neon-green animate-pulse';
+                
+                // Update search results to show website at #1
+                setTimeout(() => {
+                    searchResults.innerHTML = finalResults.map((result, index) => createSearchResult(result, index)).join('');
+                    
+                    // Animate new results
+                    setTimeout(() => {
+                        document.querySelectorAll('.search-result').forEach((el, index) => {
+                            setTimeout(() => {
+                                el.classList.add('visible');
+                            }, index * 150);
+                        });
+                    }, 100);
+                }, 500);
+            }, 6000);
+        }
+        
+        // Start the animation when the hero section is visible
+        const heroObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateGoogleRanking();
+                    heroObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        // Observe the hero section
+        const heroSection = document.querySelector('.gradient-bg');
+        if (heroSection) {
+            heroObserver.observe(heroSection);
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'982a2366b739a78c',t:'MTc1ODQ2Mzc0NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
